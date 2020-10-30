@@ -7,7 +7,7 @@ FiftyOne is an early stage open source project that aims to make CV/ML a product
 Visualizing labelled datasets is *slow and tedious*. CV/ML engineers are often bogged down by it, or avoid it because of the burden it carries. Despite this, being able to make observations about your datasets and models is imperative in order to iterate on them, especially once a baseline has been established.
 
 ## Project goals
-* Rapid dataset and model analysis and inspection
+* Rapid visual dataset and model analysis and inspection
 * Natural scalability
 * Seamless collaboration
 * Support for all visual data types (image, video, point clouds, etc.)
