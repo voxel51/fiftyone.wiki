@@ -13,8 +13,6 @@ Visualizing labelled datasets is *slow and tedious*. CV/ML engineers are often b
 * Support for all visual data types (image, video, point clouds, etc.)
 * Simple integrations with annotation and expeirement providers
 
-## Project organization
-
 ## Users
 *  [FiftyOne documentation](https://voxel51.com/docs/fiftyone/)
    * [User guides](https://voxel51.com/docs/fiftyone/user_guide/index.html)
