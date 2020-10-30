@@ -22,7 +22,7 @@ Visualizing labelled datasets is *slow and tedious*. CV/ML engineers are often b
 
 ## Contributors
 
-As an open source project on GitHub, the FiftyOne [Projects](https://github.com/voxel51/fiftyone/projects) page is used to plan, triage, and track issues and feature goals. Our current projects focus on the 1.0 goals of FiftyOne, organized into a small set of projects. Smaller feature requests and bugs are triaged and tracked in a separate [Issue Status](https://github.com/voxel51/fiftyone/projects/5)
+As an open source project on GitHub, the FiftyOne [Projects](https://github.com/voxel51/fiftyone/projects) page is used to plan, triage, and track issues and feature goals. Our current projects focus on the 1.0 goals of FiftyOne, organized into a small set of projects. Smaller feature requests and bugs are triaged and tracked in a separate [Issue Status](https://github.com/voxel51/fiftyone/projects/5) project.
 
 ### Getting started
 
