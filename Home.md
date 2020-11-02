@@ -1,6 +1,6 @@
 # Welcome to the FiftyOne Wiki!
 
-FiftyOne is an early stage open source project that aims to make CV/ML a productive science for individuals and teams of any size. This wiki outlines the core motivations and goals of FiftyOne and catalogs resources for prospective users and contributors.
+FiftyOne is an open source project that aims to make CV/ML a productive science for individuals and teams of any size. This wiki outlines the core motivations and goals of FiftyOne and catalogs resources for prospective users and contributors.
 
 ## Project motivations
 
