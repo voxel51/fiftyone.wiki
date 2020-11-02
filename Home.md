@@ -26,4 +26,4 @@ As an open source project on GitHub, the FiftyOne [Projects](https://github.com/
 
 ### Getting started
 
-As FiftyOne is still in its infancy, core abstractions technologies are still very much in flux. Because of this, we recommend prospective contributors to explore the [Issue Status](https://github.com/voxel51/fiftyone/projects/5) page to seek out a `good first issue` bug or feature request that has not already been started.
+As FiftyOne is still in its infancy, core abstractions and technologies are still very much in flux. Because of this, we recommend prospective contributors to explore the [good first issues](https://github.com/voxel51/fiftyone/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) that are currently open.
