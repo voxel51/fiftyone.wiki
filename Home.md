@@ -15,7 +15,7 @@ Visualizing labelled datasets is *slow and tedious*. CV/ML engineers are often b
 
 ## Users
 *  [FiftyOne documentation](https://voxel51.com/docs/fiftyone/)
-   * [User guides](https://voxel51.com/docs/fiftyone/user_guide/index.html)
+   * [User guide](https://voxel51.com/docs/fiftyone/user_guide/index.html)
    * [CLI documentation](https://voxel51.com/docs/fiftyone/cli/index.html)
    * [API reference](https://voxel51.com/docs/fiftyone/api/fiftyone.html)
 
